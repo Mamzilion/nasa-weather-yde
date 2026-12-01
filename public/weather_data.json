@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-30 20:35:26 UTC",
+  "last_update": "2026-12-01 12:36:10 UTC",
   "location": "Yaoundé, Cameroun",
   "coordinates": {
     "lat": 3.848,
@@ -43209,6 +43209,20 @@
       "T2M": 24.98,
       "T2M_MAX": 29.5,
       "T2M_MIN": 22.32
+    },
+    {
+      "Date": "2026-11-25",
+      "ALLSKY_SFC_SW_DWN": 6.0823,
+      "T2M": 25.0,
+      "T2M_MAX": 29.68,
+      "T2M_MIN": 22.0
+    },
+    {
+      "Date": "2026-11-26",
+      "ALLSKY_SFC_SW_DWN": 4.5334,
+      "T2M": 24.72,
+      "T2M_MAX": 29.33,
+      "T2M_MIN": 21.51
     }
   ],
   "hourly_timeseries": []
