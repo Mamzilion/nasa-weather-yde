@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-14 20:08:43 UTC",
+  "last_update": "2026-12-15 17:17:00 UTC",
   "location": "Yaoundé, Cameroun",
   "coordinates": {
     "lat": 3.848,
@@ -43045,114 +43045,114 @@
     {
       "Date": "2026-11-01",
       "ALLSKY_SFC_SW_DWN": 1.9567,
-      "T2M": 25.19,
-      "T2M_MAX": 29.38,
-      "T2M_MIN": 22.03
+      "T2M": 24.69,
+      "T2M_MAX": 28.61,
+      "T2M_MIN": 21.18
     },
     {
       "Date": "2026-11-02",
       "ALLSKY_SFC_SW_DWN": 6.557,
-      "T2M": 25.56,
-      "T2M_MAX": 30.13,
-      "T2M_MIN": 22.22
+      "T2M": 25.32,
+      "T2M_MAX": 29.42,
+      "T2M_MIN": 21.67
     },
     {
       "Date": "2026-11-03",
       "ALLSKY_SFC_SW_DWN": 6.1195,
-      "T2M": 25.05,
-      "T2M_MAX": 29.26,
-      "T2M_MIN": 22.19
+      "T2M": 25.47,
+      "T2M_MAX": 29.66,
+      "T2M_MIN": 21.68
     },
     {
       "Date": "2026-11-04",
       "ALLSKY_SFC_SW_DWN": 1.4743,
-      "T2M": 25.02,
-      "T2M_MAX": 29.39,
-      "T2M_MIN": 22.47
+      "T2M": 25.14,
+      "T2M_MAX": 29.17,
+      "T2M_MIN": 22.02
     },
     {
       "Date": "2026-11-05",
       "ALLSKY_SFC_SW_DWN": 5.4074,
-      "T2M": 24.66,
-      "T2M_MAX": 28.78,
-      "T2M_MIN": 22.36
+      "T2M": 24.68,
+      "T2M_MAX": 28.37,
+      "T2M_MIN": 22.21
     },
     {
       "Date": "2026-11-06",
       "ALLSKY_SFC_SW_DWN": 5.9758,
-      "T2M": 23.86,
-      "T2M_MAX": 27.51,
-      "T2M_MIN": 22.03
+      "T2M": 23.67,
+      "T2M_MAX": 26.75,
+      "T2M_MIN": 21.83
     },
     {
       "Date": "2026-11-07",
       "ALLSKY_SFC_SW_DWN": 4.9702,
-      "T2M": 23.93,
-      "T2M_MAX": 27.88,
-      "T2M_MIN": 21.62
+      "T2M": 24.68,
+      "T2M_MAX": 29.07,
+      "T2M_MIN": 20.82
     },
     {
       "Date": "2026-11-08",
       "ALLSKY_SFC_SW_DWN": 5.4226,
-      "T2M": 24.93,
-      "T2M_MAX": 29.26,
-      "T2M_MIN": 21.54
+      "T2M": 24.96,
+      "T2M_MAX": 28.73,
+      "T2M_MIN": 21.43
     },
     {
       "Date": "2026-11-09",
       "ALLSKY_SFC_SW_DWN": 5.3772,
-      "T2M": 24.95,
-      "T2M_MAX": 29.44,
-      "T2M_MIN": 21.72
+      "T2M": 25.28,
+      "T2M_MAX": 29.01,
+      "T2M_MIN": 22.04
     },
     {
       "Date": "2026-11-10",
       "ALLSKY_SFC_SW_DWN": 4.3202,
-      "T2M": 24.81,
-      "T2M_MAX": 29.47,
-      "T2M_MIN": 21.74
+      "T2M": 24.54,
+      "T2M_MAX": 27.9,
+      "T2M_MIN": 21.94
     },
     {
       "Date": "2026-11-11",
       "ALLSKY_SFC_SW_DWN": 4.8571,
-      "T2M": 24.53,
-      "T2M_MAX": 28.6,
-      "T2M_MIN": 22.41
+      "T2M": 24.87,
+      "T2M_MAX": 28.99,
+      "T2M_MIN": 20.84
     },
     {
       "Date": "2026-11-12",
       "ALLSKY_SFC_SW_DWN": 5.8421,
-      "T2M": 24.37,
-      "T2M_MAX": 28.57,
-      "T2M_MIN": 22.08
+      "T2M": 23.86,
+      "T2M_MAX": 27.93,
+      "T2M_MIN": 21.02
     },
     {
       "Date": "2026-11-13",
       "ALLSKY_SFC_SW_DWN": 5.827,
-      "T2M": 23.95,
-      "T2M_MAX": 28.27,
-      "T2M_MIN": 21.59
+      "T2M": 24.34,
+      "T2M_MAX": 28.42,
+      "T2M_MIN": 20.69
     },
     {
       "Date": "2026-11-14",
       "ALLSKY_SFC_SW_DWN": 6.0511,
-      "T2M": 24.26,
-      "T2M_MAX": 28.83,
-      "T2M_MIN": 20.53
+      "T2M": 24.39,
+      "T2M_MAX": 29.33,
+      "T2M_MIN": 20.16
     },
     {
       "Date": "2026-11-15",
       "ALLSKY_SFC_SW_DWN": 6.2287,
-      "T2M": 24.7,
-      "T2M_MAX": 29.81,
-      "T2M_MIN": 20.39
+      "T2M": 25.07,
+      "T2M_MAX": 30.62,
+      "T2M_MIN": 19.62
     },
     {
       "Date": "2026-11-16",
       "ALLSKY_SFC_SW_DWN": 5.9875,
-      "T2M": 24.61,
-      "T2M_MAX": 29.54,
-      "T2M_MIN": 20.99
+      "T2M": 25.26,
+      "T2M_MAX": 30.3,
+      "T2M_MIN": 20.45
     },
     {
       "Date": "2026-11-17",
@@ -43314,6 +43314,13 @@
       "T2M": 24.24,
       "T2M_MAX": 29.42,
       "T2M_MIN": 19.91
+    },
+    {
+      "Date": "2026-12-10",
+      "ALLSKY_SFC_SW_DWN": 5.4283,
+      "T2M": 24.29,
+      "T2M_MAX": 29.01,
+      "T2M_MIN": 20.69
     }
   ],
   "hourly_timeseries": []
